@@ -3,3 +3,6 @@ node_modules
 # Embedded git repos — not tracked
 app/
 workflows/ComfyUI_examples/
+
+# Generated synthetic data output
+synthetic-data/output/
