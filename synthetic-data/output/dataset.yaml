@@ -1,0 +1,6 @@
+path: /home/maska/pinokio/api/comfy.git/synthetic-data/output
+train: images
+val: images
+
+nc: 6
+names: ["cables", "cut", "holes", "chunks", "tear", "deterioration"]

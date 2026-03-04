@@ -1,0 +1,110 @@
+{
+  "comfyui_api_url": "http://127.0.0.1:8188",
+
+  "model": "flux1-fill-dev.safetensors",
+  "unet_weight_dtype": "fp8_e4m3fn",
+
+  "clip": {
+    "clip1": "t5xxl_fp16.safetensors",
+    "clip2": "clip_l.safetensors"
+  },
+
+  "vae": "ae.safetensors",
+
+  "lora": {
+    "name": "tirecrack-000002",
+    "weight": 0.85
+  },
+
+  "camera_angles": ["tread", "out_sidewall", "in_sidewall", "inner"],
+
+  "camera_contexts": {
+    "tread":        "close-up macro photo of tire tread rubber surface",
+    "out_sidewall": "close-up macro photo of tire outer sidewall rubber surface",
+    "in_sidewall":  "close-up macro photo of tire inner sidewall rubber surface",
+    "inner":        "close-up macro photo of tire inner rubber surface"
+  },
+
+  "generation": {
+    "num_per_image_per_class": 3,
+    "seed": -1
+  },
+
+  "flux_settings": {
+    "steps": 30,
+    "distilled_cfg_scale": 3.5,
+    "denoising_strength": 0.95,
+    "timeout": 300
+  },
+
+  "defect_classes": {
+    "cables": {
+      "id": 0,
+      "mask_type": "strip",
+      "min_length_pct": 15,
+      "max_length_pct": 35,
+      "min_width_pct": 3,
+      "max_width_pct": 8,
+      "edge_jitter_pct": 1.5,
+      "blur_pct": 0.4,
+      "denoising_strength": 0.93,
+      "prompt": "exposed steel belt cables, metallic tire cords visible through damaged rubber, industrial defect"
+    },
+    "cut": {
+      "id": 1,
+      "mask_type": "cut",
+      "min_length_pct": 8,
+      "max_length_pct": 25,
+      "min_width_pct": 2.0,
+      "max_width_pct": 4.0,
+      "angle_range": 20,
+      "blur_pct": 0.3,
+      "denoising_strength": 0.97,
+      "prompt": "sharp cut through black rubber tire surface, thin dark incision line, clean cut edges, rubber cut defect"
+    },
+    "holes": {
+      "id": 2,
+      "mask_type": "hole",
+      "min_radius_pct": 1.5,
+      "max_radius_pct": 4.5,
+      "irregularity": 0.15,
+      "blur_pct": 0.3,
+      "denoising_strength": 0.93,
+      "prompt": "tire puncture hole defect, round hole through rubber, dark cavity, puncture damage"
+    },
+    "chunks": {
+      "id": 3,
+      "mask_type": "chunk",
+      "min_size_pct": 5,
+      "max_size_pct": 15,
+      "n_vertices_min": 5,
+      "n_vertices_max": 9,
+      "blur_pct": 0.5,
+      "denoising_strength": 0.93,
+      "prompt": "missing rubber chunk, torn away rubber piece, jagged rubber edge, chunk missing from tire surface"
+    },
+    "tear": {
+      "id": 4,
+      "mask_type": "tear",
+      "min_length_pct": 10,
+      "max_length_pct": 28,
+      "min_width_pct": 1.5,
+      "max_width_pct": 5.0,
+      "angle_range": 30,
+      "blur_pct": 0.2,
+      "denoising_strength": 0.88,
+      "prompt": "tire rubber tear defect, ripped rubber surface, torn rubber flap, irregular tear damage"
+    },
+    "deterioration": {
+      "id": 5,
+      "mask_type": "deterioration",
+      "min_size_pct": 12,
+      "max_size_pct": 28,
+      "n_blobs_min": 3,
+      "n_blobs_max": 6,
+      "blur_pct": 2.0,
+      "denoising_strength": 0.88,
+      "prompt": "tire rubber surface deterioration, surface crazing, aged rubber degradation, rubber micro cracks, surface wear"
+    }
+  }
+}

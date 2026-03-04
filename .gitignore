@@ -1,2 +1,5 @@
 node_modules
 .DS_Store
+# Embedded git repos — not tracked
+app/
+workflows/ComfyUI_examples/

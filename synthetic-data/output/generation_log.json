@@ -1,0 +1,50 @@
+[
+  {
+    "camera": "tread",
+    "defect": "holes",
+    "class_id": 2,
+    "source": "tread000.png",
+    "seed": 4168561628,
+    "image": "output/tread/holes/images/tread000_holes_000_s4168561628.png",
+    "label": "output/tread/holes/labels/tread000_holes_000_s4168561628.txt",
+    "mask": "output/tread/holes/masks/tread000_holes_000_s4168561628_mask.png",
+    "bbox_pixels": [
+      560,
+      514,
+      640,
+      562
+    ]
+  },
+  {
+    "camera": "tread",
+    "defect": "holes",
+    "class_id": 2,
+    "source": "tread000.png",
+    "seed": 3859631483,
+    "image": "output/tread/holes/images/tread000_holes_001_s3859631483.png",
+    "label": "output/tread/holes/labels/tread000_holes_001_s3859631483.txt",
+    "mask": "output/tread/holes/masks/tread000_holes_001_s3859631483_mask.png",
+    "bbox_pixels": [
+      735,
+      245,
+      823,
+      317
+    ]
+  },
+  {
+    "camera": "tread",
+    "defect": "holes",
+    "class_id": 2,
+    "source": "tread000.png",
+    "seed": 1435548796,
+    "image": "output/tread/holes/images/tread000_holes_002_s1435548796.png",
+    "label": "output/tread/holes/labels/tread000_holes_002_s1435548796.txt",
+    "mask": "output/tread/holes/masks/tread000_holes_002_s1435548796_mask.png",
+    "bbox_pixels": [
+      504,
+      776,
+      572,
+      858
+    ]
+  }
+]

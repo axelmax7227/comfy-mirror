@@ -1,0 +1,7 @@
+{
+  "title": "Comfyui",
+  "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. https://github.com/comfyanonymous/ComfyUI",
+  "plugin": {
+    "menu": []
+  }
+}
